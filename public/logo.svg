@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Logo Diskominfo Kalimantan Barat</title>
+  <desc id="desc">Simbol gelombang komunikasi berlapis warna biru tua, biru, dan cyan di dalam lingkaran.</desc>
+  <circle cx="128" cy="128" r="119" fill="#fff" stroke="#18358e" stroke-width="9"/>
+  <circle cx="128" cy="128" r="104" fill="none" stroke="#d6e3f2" stroke-width="2"/>
+  <g transform="translate(128 116)">
+    <path d="M-78 18C-106-29-74-79-22-83 25-88 70-62 76-25 48-48 14-53-15-38-42-24-43 4-24 20-7 34 15 22 20 3 30 38 2 60-31 53-54 48-68 36-78 18Z" fill="#101a91"/>
+    <path d="M-61 25C-83-12-58-53-16-57 21-61 56-41 61-12 39-31 11-34-12-22-34-12-34 10-19 22-5 33 14 24 18 8 25 35 2 50-26 45-45 41-56 33-61 25Z" fill="#086ed7"/>
+    <path d="M-42 30C-58 3-39-27-9-31 18-35 40-20 44 0 28-14 8-16-8-8-23 0-23 14-13 22-4 29 9 23 12 12 17 30 1 40-18 37-31 35-39 31-42 30Z" fill="#16b9e7"/>
+  </g>
+  <text x="128" y="202" text-anchor="middle" fill="#15358f" font-family="Arial,sans-serif" font-size="21" font-weight="800">KOMINFO</text>
+  <text x="128" y="221" text-anchor="middle" fill="#15358f" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="1">KALIMANTAN BARAT</text>
+</svg>

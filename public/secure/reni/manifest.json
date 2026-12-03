@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "salt": "xDHsug598YQzrob3wL2JFQ==",
+  "iterations": 650000,
+  "payload": "payload.bin",
+  "assets": [
+    {
+      "key": "a1",
+      "file": "assets/a1.bin",
+      "mime": "audio/mpeg"
+    },
+    {
+      "key": "a2",
+      "file": "assets/a2.bin",
+      "mime": "image/webp"
+    },
+    {
+      "key": "a3",
+      "file": "assets/a3.bin",
+      "mime": "image/webp"
+    },
+    {
+      "key": "a4",
+      "file": "assets/a4.bin",
+      "mime": "image/webp"
+    }
+  ]
+}
